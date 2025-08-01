@@ -12,6 +12,8 @@ As a travel creator, your audience trusts you. You share hacks, find the best sp
 
 * 💰 **Generate Passive Income:** Earn money on every trip your followers book. Our system is designed to help you monetize your content in a way that feels helpful, not pushy.
 
+* 📣 **Permanent contact with subscribers:** You are your subscribers are always in touch via Telegram or Whatsapp bot. Offer them AI travel assistant and other trending features.
+
 ## Launch Your Own Savings Bot in 5 Steps
 
 ### 1. Install the Extension
@@ -41,6 +43,10 @@ Now, you can share this links everywhere:
 * As a "link in bio" on Instagram or TikTok
 * Within your blog posts and articles
 * In your newsletter or community channels
+
+Your customers can find the best dates for their planning trips in a few clicks - and save hundreds of euros😉
+
+![How to find the best dates for any trip](https://media.licdn.com/dms/image/v2/D4E2DAQGKD2r3ZHUOZQ/profile-treasury-image-shrink_800_800/B4EZhlH8s9GwAg-/0/1754043240061?e=1754650800&v=beta&t=ZyKu0HlqXpXqnAc2YhXT6AEvRFV3IFGx5l6wsVp4sXo)
 
 ## What's Next?
 
