@@ -2,7 +2,7 @@
 
 As a travel creator, your audience trusts you. You share hacks, find the best spots, and inspire them to travel. But what if you could give them a tool that **guarantees** savings of hundreds of euros on every trip, and turn that trust into passive income?
 
-> Introducing **Best Dates Travel for Creators**: a powerful, white-label tool you can offer to your followers. This isn't just another affiliate product; it's a high-value service that you can brand as your own and offer to your audience for free.
+Introducing **Best Dates Travel for Creators**: a powerful, white-label tool you can offer to your followers. This isn't just another affiliate product; it's a high-value service that you can brand as your own and offer to your audience for free.
 
 ## Why Offer Best Dates Travel to Your Audience?
 
