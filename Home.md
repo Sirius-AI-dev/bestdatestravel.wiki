@@ -17,11 +17,11 @@ As a travel creator, your audience trusts you. You share hacks, find the best sp
 ## Launch Your Own Savings Bot in 5 Steps
 
 ### 1. Install the Extension
-Download the **"Best Dates Travel for Creators"** Chrome extension. This lightweight tool runs in the background and is the control center for your entire setup.
+Install [**"Best Dates Travel"** Chrome extension](https://chromewebstore.google.com/detail/Best%20Dates%20Travel/fjnmcacfopkbjbfemcjdbbblkbdmmiji). This lightweight tool runs in the background and is the control center for your entire setup.
 
 ### 2. Run Telegram or Whatsapp bot to connect your extension with the messenger
 
-![Chrome extension on startup](https://media.licdn.com/dms/image/v2/D4E2DAQHMVC_o75QBow/profile-treasury-image-shrink_800_800/B4EZhlHZ.TGcAY-/0/1754043097520?e=1754650800&v=beta&t=j9ix6c_Q4eciYN8bh90Cgi7gEr829HuD8cCK_f1maKw)
+![Chrome extension on startup](https://bestdatestravel.com/assets/extension_run.png)
 
 ### 3. Inside the bot, select "Run business" option and set up Monetization
 Choose how you want to earn. You can select one or both options directly in the extension's settings.
@@ -30,7 +30,7 @@ Choose how you want to earn. You can select one or both options directly in the 
 * **Booking.com Affiliate Program (Recommended):** Simply enter your Booking.com affiliate ID. When a user finds a great deal through your bot and books it, the link will automatically include your affiliate code, and you'll earn a commission. This is the most seamless and effective way to generate income.
 * **Direct Donations:** Add your "Buy Me a Coffee," "Patreon," or other donation link. After a user saves money, your bot can suggest a small donation as a thank you.
 
-![How to start earning money](https://media.licdn.com/dms/image/v2/D4E2DAQFo-kmkYlCPbA/profile-treasury-image-shrink_800_800/B4EZhlJYxhGUAY-/0/1754043617052?e=1754650800&v=beta&t=raehj5vQfKiOLxSm4094vcXhCFXrsO0HztaVCrT2SZ8)
+![How to start earning money](https://bestdatestravel.com/assets/business_start.png)
 
 ### 4. Optionally, connect Your Own Telegram Bot
 With a few clicks inside Telegram, you can link your own Telegram bot. It could be created in minutes. No coding is required.
@@ -46,7 +46,7 @@ Now, you can share this links everywhere:
 
 Your customers can find the best dates for their planning trips in a few clicks - and save hundreds of euros😉
 
-![How to find the best dates for any trip](https://media.licdn.com/dms/image/v2/D4E2DAQGKD2r3ZHUOZQ/profile-treasury-image-shrink_800_800/B4EZhlH8s9GwAg-/0/1754043240061?e=1754650800&v=beta&t=ZyKu0HlqXpXqnAc2YhXT6AEvRFV3IFGx5l6wsVp4sXo)
+![How to find the best dates for any trip](https://bestdatestravel.com/assets/trip_search.png)
 
 ## What's Next?
 
